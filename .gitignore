@@ -1,0 +1,10 @@
+Fetched_Images/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore virtual environment if created
+venv/
+.env/
